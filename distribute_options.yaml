@@ -1,0 +1,15 @@
+name: pease
+description: 白噪音播放器 - 轻松找到属于你的宁静
+
+publish_to:
+  - github
+
+releases:
+  - name: dev
+    jobs:
+      - name: release-windows
+        package:
+          platform: windows
+          target: exe
+          build_args:
+            release: true
